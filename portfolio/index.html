@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rubika M | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">Rubika<span>.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact" class="btn-nav">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Rubika M</h1>
+      <h2 class="hero-role">B.E CSE (Cyber Security) <span class="typed" id="typed"></span></h2>
+      <p class="hero-desc">Aspiring Cybersecurity Professional & Developer passionate about building secure, scalable systems and solving real-world security challenges.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-secondary">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>110+</span><p>LeetCode</p></div>
+        <div class="stat"><span>800+</span><p>SkillRack</p></div>
+        <div class="stat"><span>7.45</span><p>CGPA</p></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-header"><span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span></div>
+        <pre><code><span class="kw">class</span> <span class="cl">Rubika</span>:
+  role = <span class="str">"CSE (CYS) Student"</span>
+  skills = [<span class="str">"Python"</span>, <span class="str">"Java"</span>, <span class="str">"C++"</span>]
+  passion = <span class="str">"CyberSecurity"</span>
+  cgpa = <span class="num">7.45</span>
+
+  <span class="kw">def</span> <span class="fn">solve</span>(self, problem):
+    <span class="kw">return</span> <span class="str">"Optimal Solution"</span></code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-tag">// about me</div>
+    <h2 class="section-title">About Me</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm a B.E. Computer Science (Cyber Security) student at Sri Eshwar College of Engineering, with hands-on experience in vulnerability assessment, penetration testing, and network security through multiple internships.</p>
+        <p>I've interned at RamPex Technologies, Corizo, and CodeAlpha — working on real-world cybersecurity projects including an Advanced Bug Hunter Application and network security tools.</p>
+        <p>I'm actively seeking placement opportunities where I can contribute, learn, and grow as a cybersecurity professional and developer.</p>
+      </div>
+      <div class="about-cards">
+        <div class="info-card"><i class="fas fa-graduation-cap"></i><div><h4>Education</h4><p>Sri Eshwar College of Engineering</p></div></div>
+        <div class="info-card"><i class="fas fa-map-marker-alt"></i><div><h4>Location</h4><p>Tamil Nadu, India</p></div></div>
+        <div class="info-card"><i class="fas fa-shield-alt"></i><div><h4>Specialization</h4><p>Cyber Security</p></div></div>
+        <div class="info-card"><i class="fas fa-briefcase"></i><div><h4>Status</h4><p>Open to Opportunities</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-tag">// skills</div>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3><i class="fas fa-code"></i> Languages</h3>
+        <div class="skill-tags">
+          <span>C</span><span>C++</span><span>Python</span><span>Java</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fas fa-brain"></i> Core Concepts</h3>
+        <div class="skill-tags">
+          <span>DSA</span><span>DBMS</span><span>OOP</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fas fa-database"></i> Database</h3>
+        <div class="skill-tags">
+          <span>MySQL</span><span>MongoDB</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fas fa-globe"></i> Web Technologies</h3>
+        <div class="skill-tags">
+          <span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fas fa-tools"></i> Tools</h3>
+        <div class="skill-tags">
+          <span>VS Code</span><span>GitHub</span><span>Canva</span><span>Excel</span><span>PowerPoint</span><span>Jupyter Notebook</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <h3><i class="fas fa-shield-alt"></i> Security Skills</h3>
+        <div class="skill-tags">
+          <span>Vulnerability Assessment</span><span>Penetration Testing</span><span>Network Security</span><span>Threat Analysis</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-tag">// projects</div>
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-network-wired project-icon"></i>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>Network Sniffer Tool</h3>
+        <p>A real-time network packet sniffer that captures and analyzes traffic, extracting source/destination IPs, protocols, and payload data for security assessment.</p>
+        <div class="project-tags"><span>Python</span><span>Scapy</span><span>Networking</span></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-bug project-icon"></i>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>Network Scanner & Vulnerability Reporter</h3>
+        <p>Identifies active hosts, open ports, and exposed services. Generates detailed vulnerability reports with risk classifications, mitigation measures, and an interactive dashboard for historical records.</p>
+        <div class="project-tags"><span>Network Scanning</span><span>Security</span><span>Dashboard</span></div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-boxes project-icon"></i>
+          <div class="project-links">
+            <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <h3>Supply Chain Management System</h3>
+        <p>Full-stack web app automating inventory tracking, order processing, and supplier management with RESTful APIs and real-time analytics dashboard.</p>
+        <div class="project-tags"><span>Java</span><span>Spring Boot</span><span>MySQL</span><span>React</span></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-tag">// experience</div>
+    <h2 class="section-title">Internship Experience</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Cybersecurity Intern</h3>
+            <span class="timeline-company">RamPex Technologies</span>
+            <span class="timeline-date">May 2026</span>
+          </div>
+          <ul>
+            <li>Assisted in identifying security vulnerabilities through vulnerability assessments and basic penetration testing on web applications and networks.</li>
+            <li>Monitored security logs, analyzed network traffic, and supported incident response activities.</li>
+            <li>Prepared security reports with remediation recommendations.</li>
+          </ul>
+          <div class="timeline-skills">
+            <span>Vulnerability Assessment</span><span>Penetration Testing</span><span>Web App Security</span><span>Log Analysis</span><span>Incident Response</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Cyber Security Intern</h3>
+            <span class="timeline-company">Corizo</span>
+            <span class="timeline-date">April – May 2026</span>
+          </div>
+          <ul>
+            <li>Developed an Advanced Bug Hunter Application to identify and analyze common web application security vulnerabilities.</li>
+            <li>Gained hands-on experience in ethical hacking, vulnerability assessment, and cybersecurity testing.</li>
+          </ul>
+          <div class="timeline-skills">
+            <span>Ethical Hacking</span><span>Penetration Testing</span><span>Web App Security</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h3>Cybersecurity Intern</h3>
+            <span class="timeline-company">CodeAlpha</span>
+            <span class="timeline-date">December 2025</span>
+          </div>
+          <ul>
+            <li>Completed a virtual cybersecurity internship focused on threat analysis, vulnerability identification, and practical security tools.</li>
+            <li>Strengthened cybersecurity fundamentals, analytical thinking, and risk assessment through project-based tasks.</li>
+          </ul>
+          <div class="timeline-skills">
+            <span>Threat Analysis</span><span>Risk Assessment</span><span>Security Tools</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="section-tag">// education</div>
+    <h2 class="section-title">Education</h2>
+    <div class="edu-grid">
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-university"></i></div>
+        <div class="edu-info">
+          <h3>Sri Eshwar College of Engineering</h3>
+          <p class="edu-degree">B.E. CSE (Cyber Security)</p>
+          <div class="edu-meta">
+            <span><i class="fas fa-calendar"></i> 2024 – 2028</span>
+            <span class="edu-score">CGPA: 7.45</span>
+          </div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-school"></i></div>
+        <div class="edu-info">
+          <h3>Sri Aanoor Vidyalaya Mat. Hr. Sec. School</h3>
+          <p class="edu-degree">HSC (Class XII)</p>
+          <div class="edu-meta">
+            <span><i class="fas fa-calendar"></i> 2022 – 2024</span>
+            <span class="edu-score">90.5%</span>
+          </div>
+        </div>
+      </div>
+      <div class="edu-card">
+        <div class="edu-icon"><i class="fas fa-school"></i></div>
+        <div class="edu-info">
+          <h3>Sri Aanoor Vidyalaya Mat. Hr. Sec. School</h3>
+          <p class="edu-degree">SSLC (Class X)</p>
+          <div class="edu-meta">
+            <span><i class="fas fa-calendar"></i> 2021 – 2022</span>
+            <span class="edu-score">96.4%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certifications">
+    <div class="section-tag">// certifications</div>
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-grid">
+      <div class="cert-card aws"><i class="fab fa-aws"></i><div><h4>AWS Academy Cloud Foundations</h4><p>AWS Academy · 2026</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Cyber Security Training</h4><p>Corizo · 2026</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Lingua Skills</h4><p>Score: B1-154 · 2026</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Network Defense Essentials</h4><p>EC-Council · 2026</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Web Development</h4><p>Corizo · 2026</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Introduction to Cyber Security</h4><p>CISCO Networking Academy · 2025</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Mastering DSA using C & C++</h4><p>Udemy · 2025</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>Introduction to Java on Azure</h4><p>Microsoft · 2025</p></div></div>
+      <div class="cert-card"><i class="fas fa-certificate"></i><div><h4>SQL (Basic, Intermediate, Advanced)</h4><p>HackerRank · 2025</p></div></div>
+    </div>
+  </section>
+
+  <!-- CODING PROFILES -->
+  <section id="coding">
+    <div class="section-tag">// coding profiles</div>
+    <h2 class="section-title">Competitive Coding</h2>
+    <div class="coding-grid">
+      <a href="https://leetcode.com" target="_blank" class="coding-card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" class="coding-logo"/>
+        <div>
+          <h3>LeetCode</h3>
+          <p class="coding-count">110+ Problems Solved</p>
+          <p class="coding-extra">Contest Rating: 1608 · Global Rank: 198,248</p>
+        </div>
+      </a>
+      <a href="https://www.skillrack.com" target="_blank" class="coding-card">
+        <div class="skillrack-icon"><i class="fas fa-terminal"></i></div>
+        <div>
+          <h3>SkillRack</h3>
+          <p class="coding-count">800+ Problems Solved</p>
+          <p class="coding-extra">Rank: 30,319</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-tag">// contact</div>
+    <h2 class="section-title">Get In Touch</h2>
+    <p class="contact-sub">I'm actively looking for placement opportunities. Feel free to reach out!</p>
+    <div class="contact-links">
+      <a href="mailto:rubika.m2024csecs@sece.ac.in" class="contact-btn"><i class="fas fa-envelope"></i> rubika.m2024csecs@sece.ac.in</a>
+      <a href="tel:+919600374577" class="contact-btn"><i class="fas fa-phone"></i> +91 9600374577</a>
+      <a href="https://linkedin.com/in/yourprofile" target="_blank" class="contact-btn"><i class="fab fa-linkedin"></i> LinkedIn</a>
+      <a href="https://github.com/yourgithub" target="_blank" class="contact-btn"><i class="fab fa-github"></i> GitHub</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed & Built by <span>Rubika M</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
